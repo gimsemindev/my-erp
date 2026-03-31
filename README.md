@@ -1,4 +1,5 @@
 # my-erp
+<<<<<<< HEAD
 
 This template should help get you started developing with Vue 3 in Vite.
 
@@ -36,3 +37,6 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+쌍용강북교육센터 개인 저장소
+>>>>>>> d1763f2173736a5aebc50e68a40d838d4b0ae9f4
